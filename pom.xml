@@ -18,7 +18,7 @@
     <groupId>com.example</groupId>
     <artifactId>AddressBook</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <packaging>jar</packaging>
+    <packaging>war</packaging>
 
     <name>AddressBook</name>
     <description>AddressBook Application</description>
